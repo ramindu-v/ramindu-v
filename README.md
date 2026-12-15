@@ -6,12 +6,11 @@
 <br>
 
 <a name="about"></a>
-<img src="assets/h-about.svg" width="100%" alt="About me">
+<img src="assets/about-cat.svg" width="100%" alt="About me">
 
 Hi, I'm **Ramindu**. I study **Computer Science with Artificial Intelligence** at the **National Institute of Business Management (NIBM)**. My public projects include a dengue forecasting dashboard, a tuition timetable scheduler and an event booking site.
 
-<img src="assets/about.svg" width="100%" alt="Studying CS with AI at NIBM. Interested in machine learning, software, web and database design.">
-<br><br>
+<br>
 
 <a name="stack"></a>
 <img src="assets/h-stack.svg" width="100%" alt="Tech stack: technologies I have worked with">
