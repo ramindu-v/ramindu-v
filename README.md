@@ -3,14 +3,10 @@
 <br><br>
 <a href="#about"><b>About</b></a> &nbsp;·&nbsp; <a href="#stack"><b>Stack</b></a> &nbsp;·&nbsp; <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp; <a href="#activity"><b>Activity</b></a> &nbsp;·&nbsp; <a href="#connect"><b>Connect</b></a>
 </div>
-<br>
 
 <a name="about"></a>
-<img src="assets/about-cat.svg" width="100%" alt="About me">
-
+<img src="assets/about-cat.svg" width="100%" alt="About me"><br>
 Hi, I'm **Ramindu**. I study **Computer Science with Artificial Intelligence** at the **National Institute of Business Management (NIBM)**. My public projects include a dengue forecasting dashboard, a tuition timetable scheduler and an event booking site.
-
-<br>
 
 <a name="stack"></a>
 <img src="assets/h-stack.svg" width="100%" alt="Tech stack: technologies I have worked with">
