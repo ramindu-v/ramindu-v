@@ -5,7 +5,7 @@
 </div>
 
 <a name="about"></a>
-<img src="assets/about-cat.svg" width="100%" alt="About me"><br>
+<img src="assets/about-cat.svg?v=2" width="100%" alt="About me"><br>
 Hi, I'm **Ramindu**. I study **Computer Science with Artificial Intelligence** at the **National Institute of Business Management (NIBM)**. My public projects include a dengue forecasting dashboard, a tuition timetable scheduler and an event booking site.
 
 <a name="stack"></a>
