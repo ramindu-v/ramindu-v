@@ -19,6 +19,7 @@ Hi, I'm **Ramindu**. I study **Computer Science with Artificial Intelligence** a
 
 <div align="center">
 <a href="https://github.com/ramindu-v/dengue-forecasting"><img src="assets/card-dengue.png" width="49%" alt="Dengue Early Warning: Weekly dengue forecasts for 26 Sri Lankan health districts, 1–4 weeks ahead. 5–14% lower error than a naive baseline (2022–2025 backtest). Screenshot of the live dashboard."></a>
+<a href="https://github.com/ramindu-v/palmsense"><img src="assets/card-palmsense.svg" width="49%" alt="PalmSense: Palmprint verification and AI palm readings in English, Sinhala and Tamil. Python, OpenCV, Streamlit and Gemini."></a>
 <a href="https://github.com/ramindu-v/smarttutor-app"><img src="assets/card-smarttutor.png" width="49%" alt="SmartTutor: Timetables built by a Prolog solver, plus attendance-risk prediction for a tuition centre. Diploma final project · team of three"></a>
 <a href="https://github.com/ramindu-v/eventra"><img src="assets/card-eventra.png" width="49%" alt="Eventra: Event booking and private-event planning, with customer accounts and an admin dashboard. Started as a university group project, later rebuilt"></a>
 <br>
