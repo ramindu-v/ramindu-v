@@ -21,9 +21,12 @@ I also enjoy **full-stack development**, especially integrating AI models into p
 
 ## Selected Projects
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[PalmSense](https://github.com/ramindu-v/palmsense)** | Verifies palmprints and generates AI palm readings in three languages. | Python, OpenCV, Streamlit |
-| **[Dengue Forecasting](https://github.com/ramindu-v/dengue-forecasting)** | Forecasts dengue cases across 26 Sri Lankan health districts up to four weeks ahead. [Live dashboard ↗](https://sri-lanka-dengue-intelligence.streamlit.app) | LightGBM, pandas, Streamlit |
-| **[SmartTutor](https://github.com/ramindu-v/smarttutor-app)** | Builds tuition timetables and flags students at risk of low attendance. | Prolog, Node.js, SQLite |
-| **[Eventra](https://github.com/ramindu-v/eventra)** | Lets customers book tickets and organisers manage events. | PHP, JavaScript, SQL |
+<div align="center">
+<a href="https://github.com/ramindu-v/palmsense"><img src="assets/card-palmsense.svg" width="49%" alt="PalmSense — Verifies palmprints and generates AI palm readings in three languages." title="PalmSense"></a>
+<a href="https://github.com/ramindu-v/dengue-forecasting"><img src="assets/card-dengue.png" width="49%" alt="Dengue Forecasting — Forecasts dengue cases across 26 Sri Lankan health districts up to four weeks ahead." title="Dengue Forecasting"></a>
+<br>
+<a href="https://github.com/ramindu-v/smarttutor-app"><img src="assets/card-smarttutor.png" width="49%" alt="SmartTutor — Builds tuition timetables and flags students at risk of low attendance." title="SmartTutor"></a>
+<a href="https://github.com/ramindu-v/eventra"><img src="assets/card-eventra.png" width="49%" alt="Eventra — Lets customers book tickets and organisers manage events." title="Eventra"></a>
+</div>
+
+[Open the live dengue dashboard ↗](https://sri-lanka-dengue-intelligence.streamlit.app)
