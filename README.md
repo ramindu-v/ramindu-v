@@ -6,7 +6,11 @@
 
 <a name="about"></a>
 <img src="https://raw.githubusercontent.com/ramindu-v/ramindu-v/68b180199b0184d1d74853ca7d8b2fd1c345926c/assets/about-cat.svg" width="100%" alt="About me"><br>
-Hi, I'm **Ramindu**. I study **Computer Science with Artificial Intelligence** at the **National Institute of Business Management (NIBM)**. My public projects include a dengue forecasting dashboard, a tuition timetable scheduler and an event booking site.
+Hi, I'm **Ramindu**. I study [Computer Science with Artificial Intelligence](https://nibm.ac.lk/course/bsc-hons-computerscience-with-ai) at **NIBM, Sri Lanka**.
+
+- **Machine learning** · I use LightGBM to [forecast dengue cases](https://github.com/ramindu-v/dengue-forecasting) across 26 Sri Lankan health districts.
+- **Computer vision** · I built [PalmSense](https://github.com/ramindu-v/palmsense) to compare palmprints using palm lines and skin texture.
+- **Robotics & IoT** · I'm exploring how sensors and embedded systems work together in a smart shopping trolley.
 
 <a name="stack"></a>
 <img src="assets/h-stack.svg" width="100%" alt="Tech stack: technologies I have worked with">
