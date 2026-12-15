@@ -6,9 +6,11 @@
 
 <a name="about"></a>
 <img src="https://raw.githubusercontent.com/ramindu-v/ramindu-v/68b180199b0184d1d74853ca7d8b2fd1c345926c/assets/about-cat.svg" width="100%" alt="About me"><br>
-Hi, I'm **Ramindu**, a second-year undergraduate at **NIBM, Sri Lanka**. I'm currently completing the HND stage of the [BSc (Hons) in Computer Science with Artificial Intelligence](https://nibm.ac.lk/course/bsc-hons-computerscience-with-ai).
+Hi, I'm **Ramindu**, a second-year undergraduate at **NIBM, Sri Lanka**, pursuing a **[BSc (Hons) in Computer Science with Artificial Intelligence](https://nibm.ac.lk/course/bsc-hons-computerscience-with-ai)**, currently at the HND stage.
 
-I'm drawn to **machine learning** and **computer vision** because I like figuring out how computers recognise patterns in data and images. I also enjoy **full-stack development**, especially turning a model into a web app people can use.
+I'm interested in **machine learning, computer vision and data-driven decision-making**, particularly through forecasting, interactive dashboards and early-warning systems.
+
+I also enjoy **full-stack development**, especially integrating AI models into practical web applications.
 
 <a name="stack"></a>
 <img src="assets/h-stack.svg" width="100%" alt="Tech stack: technologies I have worked with">
